@@ -1,25 +1,48 @@
-# Kevin Ricardo Rocha Arias — Full‑Stack & AI Automation Engineer
+<img src="./header.svg" alt="Kevin Rocha, Full-Stack & AI Automation Engineer. Mechatronics, Bogotá, Colombia" width="100%">
 
-## 🚀 About Me
-I'm a Mechatronics Engineer from Universidad Militar Nueva Granada (UMNG), currently pursuing an M.Sc. in Mechatronics at UMNG. I build software that takes a process from the first input to the final, reliable outcome: I capture and clean data, design and document APIs, model and operate databases, craft simple web UIs, and deploy and monitor everything so it runs every day.
+I'm a mechatronics engineer who builds software for real operations. I take a process from its first input to something that runs every day: data capture, APIs, databases, web interfaces, deployment and monitoring.
 
-I'm a full‑stack developer. I work on both backend and frontend likes APIs, data, and modern web UIs (React/Next.js). I focus on clarity, reliability, and shipping things people actually use.
+My background covers both sides of automation, from React and FastAPI to Siemens PLCs and Simulink models.
 
-## 🛠 Skills
-<div align="center"> <!-- Row 1 (no borders) --> <table border="0" cellspacing="16" cellpadding="0" style="border:0;border-collapse:separate;"> <tr> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/><br/> <sub>TypeScript</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/><br/> <sub>Python</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/><br/> <sub>PostgreSQL</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/><br/> <sub>MySQL</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" alt="Firebase"/><br/> <sub>Firebase</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/><br/> <sub>React</sub> </td> </tr> </table> <!-- Row 2 (no borders) --> <table border="0" cellspacing="16" cellpadding="0" style="border:0;border-collapse:separate;"> <tr> <td align="center" width="90" style="border:0;"> <!-- Next.js icon is black; add white bg for dark themes --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" style="background:#fff;border-radius:8px;padding:6px;"/><br/> <sub>Next.js</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/><br/> <sub>Docker</sub> </td> <td align="center" width="90" style="border:0;"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/><br/> <sub>Git</sub> </td> <td align="center" width="90" style="border:0;"> <!-- GitHub icon on white bg for dark themes --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" style="background:#fff;border-radius:50%;padding:6px;"/><br/> <sub>GitHub</sub> </td> <td align="center" width="90" style="border:0;"> <!-- Railway: reliable white icon (works on dark); add dark bg for contrast --> <img src="https://cdn.simpleicons.org/railway/ffffff" width="40" height="40" alt="Railway" style="background:#0B0D0E;border-radius:8px;padding:6px;"/><br/> <sub>Railway</sub> </td> <td align="center" width="90" style="border:0;"> <!-- Vercel: reliable white icon --> <img src="https://cdn.simpleicons.org/vercel/ffffff" width="40" height="40" alt="Vercel" style="background:#000;border-radius:8px;padding:6px;"/><br/> <sub>Vercel</sub> </td> </tr> </table> </div>
+- **Open to:** Full-time, project-based and consulting work in web platforms, automation and applied AI
+- **Experience:** Software engineer (independent contractor), Manuelina SAS, Jul 2025 – Dec 2026
+- **Education:** M.Sc. in Mechatronics at UMNG, in its final stage. B.Eng. in Mechatronics, UMNG, 2026
 
+## Selected projects
 
+### [Exoskeleton HMI](https://github.com/Ricardrocar/hmidise-o)
 
-# 🤝 Let’s Build Together
+Monitoring and control interface for a lower-limb exoskeleton.
 
-Open to full‑time, project‑based, or consulting roles in web platforms, automation, and applied AI.
+- Plots hip, knee and ankle motion, foot pressure and IMU signals, refreshed 25 times per second
+- Compares desired and measured joint angles, with actuator torque and tracking error for each leg
+- Includes an emergency stop, alarms and a configuration view
+- Runs on a built-in gait simulator, so you can try it without the hardware
 
-Contact:
+`Next.js` `React` `TypeScript` `Tailwind CSS`
 
-📧 kevinricardorocha7@gmail.com
+### [Purchase order email classifier](https://github.com/Ricardrocar/Algoritmo_test)
 
-🔗 LinkedIn: https://www.linkedin.com/in/your‑profile
+Backend that reads a Gmail inbox and sorts purchase orders from quotes. Built as a technical assessment.
 
-💼 GitHub: https://github.com/Ricardrocar
+- Connects to the Gmail API with OAuth and reads both messages and PDF attachments
+- Extracts the products and labels each email as `PO` or `QUOTE`
+- Exports the results as JSON, CSV and XLSX in a single ZIP file
+- Starts with one Docker command
 
+`Python` `FastAPI` `Gmail API` `Docker`
 
+## Tech stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Backend** | <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs" height="32" alt=""><br>Python, FastAPI, Node.js |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind" height="32" alt=""><br>TypeScript, React, Next.js, Tailwind CSS |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase" height="32" alt=""><br>PostgreSQL, MySQL, MongoDB, Firebase, SQL Server |
+| **AI and ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="32" alt=""><br>PyTorch, TensorFlow, scikit-learn |
+| **Cloud and DevOps** | <img src="https://skillicons.dev/icons?i=docker,aws,azure,vercel,github" height="32" alt=""><br>Docker, AWS, Azure, Vercel, Railway, Git, GitHub |
+| **Industrial and engineering** | <img src="https://skillicons.dev/icons?i=matlab" height="32" alt=""><br>MATLAB/Simulink, Siemens PLCs (TIA Portal), SolidWorks, sensors and instrumentation |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kevin-ricardo-rocha-36aba0372) · [kevinricardorocha7@gmail.com](mailto:kevinricardorocha7@gmail.com)
